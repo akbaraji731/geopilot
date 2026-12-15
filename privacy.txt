@@ -1,0 +1,76 @@
+KEBIJAKAN PRIVASI
+GeoPilot - Fake GPS
+Terakhir diperbarui: 15 Desember 2026
+
+1. PENDAHULUAN
+
+GeoPilot - Fake GPS ("Aplikasi", "kami") menghormati privasi Anda. Kebijakan ini menjelaskan data apa yang kami akses, bagaimana kami menggunakannya, dan bagaimana kami melindunginya. Dengan menggunakan Aplikasi, Anda menyetujui kebijakan ini.
+
+2. DATA YANG KAMI AKSES
+
+Aplikasi ini adalah aplikasi lokasi palsu (mock location) yang berjalan sepenuhnya di perangkat Anda. Kami TIDAK mengumpulkan, mengirim, atau menyimpan data pribadi Anda ke server kami.
+
+Data yang diakses secara lokal di perangkat Anda:
+- Lokasi perangkat (hanya saat Anda menekan tombol "My Location" untuk mengambil koordinat awal)
+- Koordinat lokasi yang Anda simpan secara manual
+- Pengaturan aplikasi (tema, bahasa, jenis peta)
+- Riwayat lokasi tersimpan (disimpan lokal di perangkat)
+
+Aplikasi TIDAK mengakses:
+- Nama, email, nomor telepon, atau kontak
+- Foto, video, atau file pribadi
+- IMEI, nomor seri perangkat, atau ID iklan
+- Riwayat penjelajahan atau aplikasi lain
+
+3. PENGGUNAAN DATA
+
+Data lokasi dan pengaturan hanya digunakan untuk:
+- Menjalankan fitur lokasi palsu (mock location)
+- Menampilkan peta, rute, dan alamat (reverse geocoding)
+- Menyimpan daftar lokasi favorit Anda di perangkat
+- Menjalankan Auto Route di latar belakang
+
+4. BERBAGI DATA DENGAN PIHAK KETIGA
+
+Kami tidak menjual, menyewakan, atau membagikan data Anda kepada pihak ketiga. Namun, Aplikasi menggunakan layanan pihak ketiga berikut yang dapat menerima data teknis:
+
+- OpenStreetMap / OpenTopoMap / Esri: untuk menampilkan tile peta. Permintaan tile berisi koordinat area yang sedang dilihat.
+- OSRM (router.project-osrm.org): untuk membangun geometri rute Auto Route. Permintaan berisi koordinat titik awal dan tujuan.
+- Nominatim (nominatim.openstreetmap.org): untuk reverse geocoding (mengubah koordinat menjadi alamat). Permintaan berisi koordinat yang sedang dipilih.
+
+Layanan tersebut dapat mencatat alamat IP dan permintaan Anda sesuai kebijakan privasi masing-masing. Kami tidak mengirimkan identitas pribadi Anda ke layanan tersebut.
+
+5. PENYIMPANAN DATA
+
+Semua data (lokasi tersimpan, pengaturan, posisi peta terakhir) disimpan secara lokal di perangkat Anda menggunakan penyimpanan internal aplikasi. Data ini tidak diunggah ke server kami. Menghapus aplikasi akan menghapus data tersebut.
+
+6. IZIN APLIKASI
+
+Aplikasi meminta izin berikut:
+- Akses lokasi (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION): untuk mengambil lokasi perangkat saat Anda menekan "My Location".
+- Mock location (ACCESS_MOCK_LOCATION): untuk mengirim lokasi palsu ke sistem Android. Izin ini hanya aktif jika Anda memilih GeoPilot di Developer Options > Select mock location app.
+- Layanan latar depan (FOREGROUND_SERVICE, FOREGROUND_SERVICE_LOCATION): untuk menjalankan Auto Route di latar belakang.
+- Notifikasi (POST_NOTIFICATIONS): untuk menampilkan notifikasi layanan Auto Route.
+- Wake lock (WAKE_LOCK): untuk menjaga perangkat tetap terjaga saat Auto Route berjalan.
+- Internet (INTERNET): untuk memuat tile peta dan layanan rute/geocoding.
+
+7. KEAMANAN
+
+Kami berkomitmen melindungi data Anda. Karena Aplikasi tidak mengirim data pribadi ke server kami, risiko kebocoran data pribadi diminimalkan. Namun, tidak ada metode transmisi atau penyimpanan elektronik yang 100% aman.
+
+8. PRIVASI ANAK
+
+Aplikasi ini tidak ditujukan untuk anak di bawah usia 13 tahun. Kami tidak dengan sengaja mengumpulkan data dari anak-anak.
+
+9. PERUBAHAN KEBIJAKAN
+
+Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Perubahan akan diumumkan di halaman ini dengan tanggal "Terakhir diperbarui" yang baru.
+
+10. HUBUNGI KAMI
+
+Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, hubungi kami di:
+Email: akbaraji731@gmail.com
+
+11. PERSETUJUAN
+
+Dengan menggunakan GeoPilot - Fake GPS, Anda menyetujui kebijakan privasi ini.
